@@ -63,6 +63,7 @@ Legend: 🆓 free · 💰 freemium (core features free, extras paid) · ⭐ edit
 - [E-Labs Video to Frames](https://www.elabsai.com/tools/video-to-frames/) - Save every frame of a video, or one every few seconds, as PNG or JPG files in one ZIP. The video is not uploaded. 🆓
 - [Markdown to Clean HTML](https://runlumi.app/webapps/markdown-to-html) - Converts Markdown to HTML locally with live preview, GFM tables and task lists; escapes raw HTML and strips unsafe link schemes. Copy or download .html. 🆓
 - [NavoKit Mermaid to PNG & SVG](https://www.navokit.com/en/tools/mermaid-to-image) - Renders Mermaid flowcharts, sequence, state, ER and Gantt diagrams locally to transparent PNG (up to 4x) or vector SVG, with four themes. 🆓 [🔓](https://github.com/Blackdcp/navokit)
+- [Poket Dev Free Tools](https://www.poketdev.com/) - Suite of browser tools: converters, formatters, generators and color tools; everything runs locally, no sign-up. 🆓
 - [Paper Size Chart & Pixel Calculator](https://yizhiweb.top/paper-sizes/) - Convert paper sizes between A, B, C, US and envelope series and get exact pixel dimensions at 72 to 600 DPI. 🆓
 - [SharkFoto SVG Converter](https://sharkfoto.com/free-tools/image/svg-converter/) - Rasterize SVG files to PNG or JPG at a chosen resolution, with transparent PNG output and no account required. 🆓
 - [SpideyData CSV to JSON Converter](https://kieapi.com/tools/csv-to-json) - Turn CSV or TSV into a JSON array of objects, keeping leading zeros, long IDs and empty fields as strings. 🆓
